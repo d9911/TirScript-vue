@@ -23,6 +23,11 @@ const router = createRouter({
       // Ленивая загрузка (lazy loading) компонента Img.vue
       component: () => import('../views/Img.vue'),
     },
+    {
+      path: '/crop',
+      name: 'ScissorsImg',
+      component: () => import('../views/ScissorsImg.vue'),
+    },
   ],
 })
 

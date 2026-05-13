@@ -152,6 +152,7 @@ const clearAll = () => {
 
 .controler {
   display: flex;
+  justify-content: center;
   gap: 10px;
 }
 .work-area {
